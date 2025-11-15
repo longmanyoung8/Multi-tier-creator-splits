@@ -125,7 +125,6 @@
     (ok new-id)
   )
 )
-
 ;; Add Contributor
 (define-public (add-contributor
     (work-id uint)
