@@ -181,7 +181,6 @@
     (ok new-contributor-id)
   )
 )
-
 ;; Update Contributor Split (must be approved by primary creator)
 (define-public (update-contributor-split
     (work-id uint)
