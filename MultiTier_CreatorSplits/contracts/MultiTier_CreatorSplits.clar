@@ -246,7 +246,6 @@
     (ok new-sale-id)
   )
 )
-
 ;; Distribute Revenue to a Single Contributor
 (define-public (distribute-to-contributor
     (sale-id uint)
