@@ -49,7 +49,6 @@
     pending-balance: uint
   }
 )
-
 ;; Track contributor count per work
 (define-map work-contributor-count
   { work-id: uint }
