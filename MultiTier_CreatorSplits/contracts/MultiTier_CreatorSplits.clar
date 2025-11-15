@@ -335,7 +335,6 @@
     (ok pending-amount)
   )
 )
-
 ;; Remove Contributor (only before any revenue)
 (define-public (remove-contributor (work-id uint) (contributor-id uint))
   (let
