@@ -287,7 +287,6 @@
     )
   )
 )
-
 ;; Mark sale as fully distributed
 (define-public (mark-sale-distributed (sale-id uint))
   (let
