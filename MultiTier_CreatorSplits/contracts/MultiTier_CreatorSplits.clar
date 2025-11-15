@@ -309,7 +309,6 @@
     (ok true)
   )
 )
-
 ;; Claim Pending Balance
 (define-public (claim-earnings (work-id uint))
   (let
