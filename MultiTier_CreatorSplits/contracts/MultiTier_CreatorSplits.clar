@@ -79,7 +79,6 @@
     claimed-at: uint
   }
 )
-
 ;; Lookup contributor ID by address
 (define-map contributor-lookup
   { work-id: uint, address: principal }
